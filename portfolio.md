@@ -4,7 +4,14 @@ title: Portfolio
 permalink: /portfolio/
 ---
 
-# Portfolio
+## Recent Projects
+
+<ul class="portfolio-grid">
+  <li class="portfolio-card">
+    <h3><a href="{{ '/portfolio/voter-map/' | relative_url }}">Voter Map</a></h3>
+    <p>An interactive map linking each state and congressional district to voter registration and representative contacts, with the design doc behind it.</p>
+  </li>
+</ul>
 
 ## Projects Archive
 

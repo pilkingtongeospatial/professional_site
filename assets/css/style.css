@@ -134,6 +134,28 @@ main.wrap:has(> .hero:last-child) {
 .portfolio-card h3 a { color: var(--ink); }
 .portfolio-card p { margin: 0; color: var(--ink-soft); font-size: 0.92rem; }
 
+/* Featured project card with screenshot preview */
+.portfolio-card--featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 1.5rem;
+  align-items: center;
+}
+.card-preview { display: block; }
+.card-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.portfolio-card--featured h3 { font-size: 1.25rem; }
+.portfolio-card--featured p { font-size: 0.98rem; }
+@media (max-width: 640px) {
+  .portfolio-card--featured { grid-template-columns: 1fr; gap: 1rem; }
+}
+
 /* Portfolio entry */
 .back-link { display: inline-block; margin-bottom: 1rem; font-size: 0.9rem; }
 .entry-summary { color: var(--ink-soft); font-size: 1.05rem; }
